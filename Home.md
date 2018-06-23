@@ -6,4 +6,4 @@ This will be updated every now and then, when I have time or it's needed/request
 
 Issues may ONLY relate directly to the project, any further issues must be solved on your own or contact someone who may know how to do what you're asking about.
 
-* Add your own event hooks [https://github.com/FCheat/Unturned-Plugin/wiki/Add-your-own-event-hooks](Link)
+* Add your own event hooks [Link](https://github.com/FCheat/Unturned-Plugin/wiki/Add-your-own-event-hooks)
