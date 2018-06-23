@@ -5,3 +5,5 @@ Here I'll post multiple tutorials and guides on how you can build up on this plu
 This will be updated every now and then, when I have time or it's needed/requested.
 
 Issues may ONLY relate directly to the project, any further issues must be solved on your own or contact someone who may know how to do what you're asking about.
+
+* Add your own event hooks ![Link](https://github.com/FCheat/Unturned-Plugin/wiki/Add-your-own-event-hooks)
