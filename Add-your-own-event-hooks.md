@@ -35,7 +35,7 @@ But, we want the *on* events inside the Provider class, **not a direct handle to
 So, let's get hooked buddy.
 
 First, if you'd like to stay with the same delegate() layout as the chat hook, this will work just fine.
-
+![<Example>](https://i.imgur.com/lAYThD3.png)
 Let's set it up, first we need the variables used, which would be "**public static SDG.Unturned.Provider.ServerConnected onServerConnected**" Which using this would require the delegate used flags which is "**Steamworks.CSteamID steamID**"
 
 * Steamworks is in Assembly-CSharp-firstpass.dll - ensure this is imported cause you'll need it for steamworks handling :)
