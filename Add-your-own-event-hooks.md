@@ -42,19 +42,19 @@ Let's set it up, first we need the variables used, which would be "**public stat
 
 Following the layout of the "onChatted" event, we can create an identical hook.
 ```
-	SDG.Unturned.Provider.onServerConnected +=
-		delegate(Steamworks.CSteamID steamID)
-		{
-			
-		};
+SDG.Unturned.Provider.onServerConnected +=
+	delegate(Steamworks.CSteamID steamID)
+	{
+		
+	};
 ```
 **Now, we have our hook.** Let's add a line inside that delegate to write to the console the steam ID of anyone connecting. Like so;
 ```
-	SDG.Unturned.Provider.onServerConnected +=
-		delegate(Steamworks.CSteamID steamID)
-		{
-			Console.WriteLine(steamID.m_SteamID.ToString() + " is joining.");
-		};
+SDG.Unturned.Provider.onServerConnected +=
+	delegate(Steamworks.CSteamID steamID)
+	{
+		Console.WriteLine(steamID.m_SteamID.ToString() + " is joining.");
+	};
 ```
 Now, we build, drag into our Plugin folder and run.
 
