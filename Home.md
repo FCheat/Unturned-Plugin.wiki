@@ -9,4 +9,4 @@ Issues may ONLY relate directly to the project, any further issues must be solve
 * Add your own event hooks [Here](https://github.com/FCheat/Unturned-Plugin/wiki/Add-your-own-event-hooks)
 * Analyze outgoing data [Here](https://github.com/FCheat/Unturned-Plugin/wiki/Analyzing-Outgoing-Data)
 * Using the built-in logging system [Here](https://github.com/FCheat/Unturned-Plugin/wiki/Using-the-built-in-server-logger)
-* Register a command through Unturned [Here](https://github.com/FCheat/Unturned-Plugin/wiki/Make-a-command,-the-Unturned-way.)
+* Register a command through Unturned [Here](https://github.com/FCheat/Unturned-Plugin/wiki/Make-a-command-by-Unturned)
