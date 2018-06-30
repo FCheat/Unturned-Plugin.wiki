@@ -12,6 +12,8 @@ But, we do not HAVE to do this, and to avoid people needing to manually make the
 
 First, to make a new command we'll need a new inherit using SDG.Unturned.Command - For example I'll be using a "Busy" message popup command as example.
 
+![Ex](https://i.imgur.com/jPPgCDT.png)
+
 `public class CommandMessageA : SDG.Unturned.Command`
 
 Then, it'll need an _initializer_ and an _override_ of `execute(Steamworks.CSteamID executorID, string parameter)` from the command class.
@@ -63,7 +65,5 @@ In our init for the plugin, before the end of the plugin setup, add the followin
 This will tell the command list "commander" to register a new instance of our command.
 
 Now, we should be able to use /help MessageA - and /MessageA to execute our command.
-
-![Ex](https://i.imgur.com/jPPgCDT.png)
 
 P.S. It's not case sensitive, **all commands including you using them get forced to lowercase before check**.
